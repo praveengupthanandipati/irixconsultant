@@ -21,7 +21,7 @@ if(isset($_POST['submitContact'])){
         $message = "Please enter a valid email address.";
     } else {
         // Email configuration
-        $to = "praveennandipati@gmail.com";
+        $to = "sales@arixconsult.com";
         $subject = "New Contact Form Submission from " . $name;
         
         // Email body
