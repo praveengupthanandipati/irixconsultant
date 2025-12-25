@@ -1,0 +1,23 @@
+[
+    {
+        "timestamp": "2025-12-25 13:36:26",
+        "name": "Test User",
+        "email": "test@example.com",
+        "company": "Test Company",
+        "message": "This is a test message to show the success message."
+    },
+    {
+        "timestamp": "2025-12-25 13:37:04",
+        "name": "Test User",
+        "email": "test@example.com",
+        "company": "Test Company",
+        "message": "This is a test message."
+    },
+    {
+        "timestamp": "2025-12-25 13:37:55",
+        "name": "Test User",
+        "email": "praveennandipati@gmail.com",
+        "company": "Test Company",
+        "message": "This is a test message to see the success alert."
+    }
+]

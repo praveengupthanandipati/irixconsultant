@@ -1,561 +1,433 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Arix Consultancy - Semiconductor Engineering Solutions</title>
-    <meta
-      name="description"
-      content="Elite Semiconductor Talent for Your Critical Projects. Connecting industry-leading companies with highly specialized engineers."
-    />
-    <!-- Bootstrap CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-    <!-- Custom CSS -->
-    <link href="styles/style.css" rel="stylesheet" />
-  </head>
 
-  <body>
-    <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arix Consultancy - Semiconductor Engineering Solutions</title>
+  <meta name="description"
+    content="Elite Semiconductor Talent for Your Critical Projects. Connecting industry-leading companies with highly specialized engineers." />
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- Custom CSS -->
+  <link href="styles/style.css" rel="stylesheet" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/logo.png" alt="ARIX Consultancy" />
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="overview.html">Overview</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="core-values.html">Core Values</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="expertise.html">Expertise</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="leadership.html">Leadership</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="future-growth.html">Future Growth</a>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary text-white rounded-pill px-4" href="contact.php">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner Carousel -->
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+    </div>
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <img src="img/banner1.png" class="d-block w-100 carousel-img-fit" alt="Semiconductor wafer manufacturing" />
+        <div class="carousel-caption text-start">
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-8">
+                <h1 class="display-5 fw-bold text-white mb-3">
+                  Elite Semiconductor Talent for Your Critical Projects
+                </h1>
+                <p class="lead text-white mb-4">
+                  Connecting industry-leading companies with highly
+                  specialized engineers and consultants across semiconductor
+                  manufacturing.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <img src="img/banner4.png" class="d-block w-100 carousel-img-fit" alt="End-to-End Solutions" />
+        <div class="carousel-caption text-start">
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-8">
+                <h1 class="display-5 fw-bold text-white mb-3">
+                  End-to-End Solutions
+                </h1>
+                <p class="lead text-white mb-4">
+                  Specialized manpower for Outsourcing, Preventive
+                  Maintenance, Corrective Maintenance and supply chain
+                  management.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item">
+        <img src="img/banner2.png" class="d-block w-100 carousel-img-fit" alt="From Design to Production" />
+        <div class="carousel-caption text-start">
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-8">
+                <h1 class="display-5 fw-bold text-white mb-3">
+                  From Design to Production
+                </h1>
+                <p class="lead text-white mb-4">
+                  Comprehensive solutions covering Gas weldment, Gas Manifold
+                  and Gas panel design, verification, testing, and production.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="carousel-item">
+        <img src="img/banner3.png" class="d-block w-100 carousel-img-fit" alt="Quality & Innovation" />
+        <div class="carousel-caption text-start">
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-8">
+                <h1 class="display-4 fw-bold text-white mb-3">
+                  Quality & Innovation Driven
+                </h1>
+                <p class="lead text-white mb-4">
+                  Partner With Leading Semiconductor Suppliers To Offer
+                  Innovative And Effective Solutions.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"><i class="fi fi-rr-arrow-small-left h4"></i></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"><i class="fi fi-rr-arrow-small-right h4"></i></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- Brief Intro -->
+  <section class="section-grey section-padding">
+    <div class="container text-center">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h2 class="mw-bold mb-4">
+            Leading Semiconductor Engineering Solutions
+          </h2>
+          <p class="lead text-muted mb-4">
+            Arix Consultancy Pte Ltd is a Singapore-based engineering and
+            sourcing consultancy. We enable fabs across Asia to optimize
+            performance, reduce operational costs, and secure reliable
+            engineering manpower.
+          </p>
+          <a href="overview.html" class="btn btn-outline-primary rounded-pill">Learn More About Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients Section -->
+  <section class="bg-white section-padding customers-section">
+    <div class="custom-container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Key Customers, Partners & Regions</h2>
+        <p class="text-muted">
+          We partner with leading Semiconductor companies and OPMs to deliver
+          exceptional solutions.
+        </p>
+      </div>
+
+      <!-- Regional Coverage Grid -->
       <div class="container">
-        <a class="navbar-brand" href="index.html">
-          <img src="img/logo.png" alt="ARIX Consultancy" />
-        </a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarMain"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarMain">
-          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-            <li class="nav-item">
-              <a class="nav-link" href="overview.html">Overview</a>
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-12">
+            <div class="row g-3 mb-5 justify-content-center">
+              <div class="col-6 col-md-4">
+                <div class="p-3 py-4 rounded shadow-sm text-center h-100 country-card">
+                  <h6 class="fw-bold mb-1">Singapore</h6>
+                  <small class="text-muted">200mm & 300mm Fabs</small>
+                </div>
+              </div>
+              <div class="col-6 col-md-4">
+                <div class="p-3 py-4 rounded shadow-sm text-center h-100 country-card">
+                  <h6 class="fw-bold mb-1">Malaysia</h6>
+                  <small class="text-muted">200mm Fabs, OSATs</small>
+                </div>
+              </div>
+              <div class="col-6 col-md-4">
+                <div class="p-3 py-4 rounded shadow-sm text-center h-100 country-card">
+                  <h6 class="fw-bold mb-1">India</h6>
+                  <small class="text-muted">New Fab Projects</small>
+                </div>
+              </div>
+              <div class="col-6 col-md-4">
+                <div class="p-3 py-4 rounded shadow-sm text-center h-100 country-card">
+                  <h6 class="fw-bold mb-1">China</h6>
+                  <small class="text-muted">OPMs & Supplies</small>
+                </div>
+              </div>
+              <div class="col-6 col-md-4">
+                <div class="p-3 py-4 rounded shadow-sm text-center h-100 country-card">
+                  <h6 class="fw-bold mb-1">Taiwan</h6>
+                  <small class="text-muted">OPMs & Exhaust</small>
+                </div>
+              </div>
+              <div class="col-6 col-md-4">
+                <div class="p-3 py-4 rounded shadow-sm text-center h-100 country-card">
+                  <h6 class="fw-bold mb-1">USA & Japan</h6>
+                  <small class="text-muted">OEM Tech Reps</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Logos -->
+      <div
+        class="row row-cols-2 row-cols-md-4 row-cols-lg-6 g-4 align-items-center justify-content-center companies-logos">
+        <!-- Logos Row 1 -->
+        <div class="col text-center">
+          <figure class="client-figure m-0 rounded-4">
+            <img src="img/TataElectronicsLogo.png" class="client-logo" alt="Tata" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0 rounded-4">
+            <img src="img/globalfoundariesLogo.png" class="client-logo" alt="GlobalFoundries" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/1544acc375eeab48afe767a0c9b9c215d95d1d48.png" class="client-logo" alt="SSMC" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/c5607fad5afb11f2e24df7b2a0ae30a72fa35c69.png" class="client-logo" alt="Applied Materials" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/521933943d78a15a10c97d6cd87cb704b4d383f2.png" class="client-logo" alt="Dashing" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/4b4e54a0af33ca1b3cdb4f99934ad83633a88bfb.png" class="client-logo" alt="ON Semi" />
+          </figure>
+        </div>
+
+        <!-- Logos Row 2 -->
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/602cf9647dfc5e3c6b2b5c963179ff73f938fe31.png" class="client-logo" alt="Pivotal" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/ad17ddf4d6a6cd2bba5b8dc198c793434503d318.png" class="client-logo" alt="Infineon" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/Micronlogo.png" class="client-logo" alt="Micron" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/297e20df920bb226000767ca4b9fc14238e7727a.png" class="client-logo" alt="ST" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/FAB.png" class="client-logo" alt="FAB" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/Chinese 1.png" class="client-logo" alt="Chinese" />
+          </figure>
+        </div>
+
+        <!-- Logos Row 3 -->
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/ichor.png" class="client-logo" alt="Ichor" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/kyocera.png" class="client-logo" alt="Kyocera" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/silterra.png" class="client-logo" alt="Silterra" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/soitec.png" class="client-logo" alt="Soitec" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/ThermoQuartz.png" class="client-logo" alt="ThermoQuartz" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/uct.png" class="client-logo" alt="UCT" />
+          </figure>
+        </div>
+        <!-- Logos Row 4 -->
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/VISlogo.png" class="client-logo" alt="VIS" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/Vitallogo.png" class="client-logo" alt="Vital" />
+          </figure>
+        </div>
+        <div class="col text-center">
+          <figure class="client-figure m-0  rounded-4">
+            <img src="img/Deefinelogo.png" class="client-logo" alt="Deefine" />
+          </figure>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <p class="text-muted">
+          Join 150+ semiconductor companies that trust us with their talent
+          needs
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6">
+          <img src="img/Footerlogo.png" alt="Arix" class="mb-3 brightness-0 invert"
+            style="height: 40px; filter: brightness(0) invert(1)" />
+          <p class="small text-secondary">
+            Leading Semiconductor Engineering Solutions Provider, Connecting
+            Exceptional Professionals with Industry Pioneers.
+          </p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-white mb-3">Services</h5>
+          <ul class="list-unstyled text-secondary small">
+            <li class="mb-2">
+              <a href="services.html">Project Consulting</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="core-values.html">Core Values</a>
+            <li class="mb-2">
+              <a href="services.html">Procurement & Sourcing</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="services.html">Services</a>
+            <li class="mb-2">
+              <a href="services.html">Contract Staffing</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="products.html">Products</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="expertise.html">Expertise</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="leadership.html">Leadership</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="future-growth.html">Future Growth</a>
-            </li>
-            <li class="nav-item ms-lg-2">
-              <a
-                class="btn btn-primary text-white rounded-pill px-4"
-                href="contact.html"
-                >Contact Us</a
-              >
+            <li class="mb-2">
+              <a href="services.html">Full Turnkey Solutions</a>
             </li>
           </ul>
         </div>
-      </div>
-    </nav>
-
-    <!-- Banner Carousel -->
-    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
-      <div class="carousel-indicators">
-        <button
-          type="button"
-          data-bs-target="#heroCarousel"
-          data-bs-slide-to="0"
-          class="active"
-        ></button>
-        <button
-          type="button"
-          data-bs-target="#heroCarousel"
-          data-bs-slide-to="1"
-        ></button>
-        <button
-          type="button"
-          data-bs-target="#heroCarousel"
-          data-bs-slide-to="2"
-        ></button>
-        <button
-          type="button"
-          data-bs-target="#heroCarousel"
-          data-bs-slide-to="3"
-        ></button>
-      </div>
-      <div class="carousel-inner">
-        <!-- Slide 1 -->
-        <div class="carousel-item active">
-          <img
-            src="img/banner1.png"
-            class="d-block w-100 carousel-img-fit"
-            alt="Semiconductor wafer manufacturing"
-          />
-          <div class="carousel-caption text-start">
-            <div class="container">
-              <div class="row">
-                <div class="col-lg-8">
-                  <h1 class="display-5 fw-bold text-white mb-3">
-                    Elite Semiconductor Talent for Your Critical Projects
-                  </h1>
-                  <p class="lead text-white mb-4">
-                    Connecting industry-leading companies with highly
-                    specialized engineers and consultants across semiconductor
-                    manufacturing.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-white mb-3">Expertise</h5>
+          <ul class="list-unstyled text-secondary small">
+            <li class="mb-2">
+              <a href="expertise.html">Equipment Engineering</a>
+            </li>
+            <li class="mb-2">
+              <a href="expertise.html">Spare & Consumable Parts</a>
+            </li>
+            <li class="mb-2">
+              <a href="expertise.html">Retrofit & Modification</a>
+            </li>
+            <li class="mb-2">
+              <a href="expertise.html">200mm & 300mm Fabs</a>
+            </li>
+          </ul>
         </div>
-
-        <!-- Slide 2 -->
-        <div class="carousel-item">
-          <img
-            src="img/banner4.png"
-            class="d-block w-100 carousel-img-fit"
-            alt="End-to-End Solutions"
-          />
-          <div class="carousel-caption text-start">
-            <div class="container">
-              <div class="row">
-                <div class="col-lg-8">
-                  <h1 class="display-5 fw-bold text-white mb-3">
-                    End-to-End Solutions
-                  </h1>
-                  <p class="lead text-white mb-4">
-                    Specialized manpower for Outsourcing, Preventive
-                    Maintenance, Corrective Maintenance and supply chain
-                    management.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Slide 3 -->
-        <div class="carousel-item">
-          <img
-            src="img/banner2.png"
-            class="d-block w-100 carousel-img-fit"
-            alt="From Design to Production"
-          />
-          <div class="carousel-caption text-start">
-            <div class="container">
-              <div class="row">
-                <div class="col-lg-8">
-                  <h1 class="display-5 fw-bold text-white mb-3">
-                    From Design to Production
-                  </h1>
-                  <p class="lead text-white mb-4">
-                    Comprehensive solutions covering Gas weldment, Gas Manifold
-                    and Gas panel design, verification, testing, and production.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Slide 4 -->
-        <div class="carousel-item">
-          <img
-            src="img/banner3.png"
-            class="d-block w-100 carousel-img-fit"
-            alt="Quality & Innovation"
-          />
-          <div class="carousel-caption text-start">
-            <div class="container">
-              <div class="row">
-                <div class="col-lg-8">
-                  <h1 class="display-4 fw-bold text-white mb-3">
-                    Quality & Innovation Driven
-                  </h1>
-                  <p class="lead text-white mb-4">
-                    Partner With Leading Semiconductor Suppliers To Offer
-                    Innovative And Effective Solutions.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="col-lg-2 col-md-6">
+          <h5 class="text-white mb-3">Contact</h5>
+          <ul class="list-unstyled text-secondary small">
+            <li class="mb-2">
+              <i class="fas fa-envelope me-2"></i> sales@arixconsult.com
+            </li>
+            <li class="mb-2">
+              <i class="fas fa-phone me-2"></i> +65 6931 7027
+            </li>
+          </ul>
+          <img src="img/SecurityCertificate.png" alt="Secured" class="mt-2" style="max-width: 100px" />
         </div>
       </div>
-      <button
-        class="carousel-control-prev"
-        type="button"
-        data-bs-target="#heroCarousel"
-        data-bs-slide="prev"
-      >
-        <span class="carousel-control-prev-icon" aria-hidden="true"><i class="fi fi-rr-arrow-small-left h4"></i></span>
-        <span class="visually-hidden">Previous</span>
-      </button>
-      <button
-        class="carousel-control-next"
-        type="button"
-        data-bs-target="#heroCarousel"
-        data-bs-slide="next"
-      >
-        <span class="carousel-control-next-icon"><i class="fi fi-rr-arrow-small-right h4"></i></span>
-        <span class="visually-hidden">Next</span>
-      </button>
+      <div class="border-top border-secondary mt-4 pt-4 text-center text-sm text-secondary">
+        <p class="mb-0 small">
+          © 2024 Arix Consultancy Pte Ltd. All rights reserved.
+        </p>
+      </div>
     </div>
+  </footer>
 
-    <!-- Brief Intro -->
-    <section class="section-grey section-padding">
-      <div class="container text-center">
-        <div class="row justify-content-center">
-          <div class="col-lg-8">
-            <h2 class="mw-bold mb-4">
-              Leading Semiconductor Engineering Solutions
-            </h2>
-            <p class="lead text-muted mb-4">
-              Arix Consultancy Pte Ltd is a Singapore-based engineering and
-              sourcing consultancy. We enable fabs across Asia to optimize
-              performance, reduce operational costs, and secure reliable
-              engineering manpower.
-            </p>
-            <a href="overview.html" class="btn btn-outline-primary rounded-pill"
-              >Learn More About Us</a
-            >
-          </div>
-        </div>
-      </div>
-    </section>
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
 
-    <!-- Clients Section -->
-    <section class="bg-white section-padding customers-section">
-      <div class="custom-container">
-        <div class="text-center mb-5">
-          <h2 class="fw-bold">Key Customers, Partners & Regions</h2>
-          <p class="text-muted">
-            We partner with leading Semiconductor companies and OPMs to deliver
-            exceptional solutions.
-          </p>
-        </div>
-
-        <!-- Regional Coverage Grid -->
-        <div class="container">
-          <div class="row justify-content-center">
-            <div class="col-md-8 col-12">
-              <div class="row g-3 mb-5 justify-content-center">
-                <div class="col-6 col-md-4">
-                  <div
-                    class="p-3 py-4 rounded shadow-sm text-center h-100 country-card"
-                  >
-                    <h6 class="fw-bold mb-1">Singapore</h6>
-                    <small class="text-muted">200mm & 300mm Fabs</small>
-                  </div>
-                </div>
-                <div class="col-6 col-md-4">
-                  <div
-                    class="p-3 py-4 rounded shadow-sm text-center h-100 country-card"
-                  >
-                    <h6 class="fw-bold mb-1">Malaysia</h6>
-                    <small class="text-muted">200mm Fabs, OSATs</small>
-                  </div>
-                </div>
-                <div class="col-6 col-md-4">
-                  <div
-                    class="p-3 py-4 rounded shadow-sm text-center h-100 country-card"
-                  >
-                    <h6 class="fw-bold mb-1">India</h6>
-                    <small class="text-muted">New Fab Projects</small>
-                  </div>
-                </div>
-                <div class="col-6 col-md-4">
-                  <div
-                    class="p-3 py-4 rounded shadow-sm text-center h-100 country-card"
-                  >
-                    <h6 class="fw-bold mb-1">China</h6>
-                    <small class="text-muted">OPMs & Supplies</small>
-                  </div>
-                </div>
-                <div class="col-6 col-md-4">
-                  <div
-                    class="p-3 py-4 rounded shadow-sm text-center h-100 country-card"
-                  >
-                    <h6 class="fw-bold mb-1">Taiwan</h6>
-                    <small class="text-muted">OPMs & Exhaust</small>
-                  </div>
-                </div>
-                <div class="col-6 col-md-4">
-                  <div
-                    class="p-3 py-4 rounded shadow-sm text-center h-100 country-card"
-                  >
-                    <h6 class="fw-bold mb-1">USA & Japan</h6>
-                    <small class="text-muted">OEM Tech Reps</small>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Logos -->
-        <div
-          class="row row-cols-2 row-cols-md-4 row-cols-lg-6 g-4 align-items-center justify-content-center companies-logos"
-        >
-          <!-- Logos Row 1 -->
-          <div class="col text-center">
-            <figure class="client-figure m-0 rounded-4">
-              <img
-                src="img/TataElectronicsLogo.png"
-                class="client-logo"
-                alt="Tata"
-              />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0 rounded-4">
-              <img
-                src="img/globalfoundariesLogo.png"
-                class="client-logo"
-                alt="GlobalFoundries"
-              />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img
-                src="img/1544acc375eeab48afe767a0c9b9c215d95d1d48.png"
-                class="client-logo"
-                alt="SSMC"
-              />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img
-                src="img/c5607fad5afb11f2e24df7b2a0ae30a72fa35c69.png"
-                class="client-logo"
-                alt="Applied Materials"
-              />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img
-                src="img/521933943d78a15a10c97d6cd87cb704b4d383f2.png"
-                class="client-logo"
-                alt="Dashing"
-              />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img
-                src="img/4b4e54a0af33ca1b3cdb4f99934ad83633a88bfb.png"
-                class="client-logo"
-                alt="ON Semi"
-              />
-            </figure>
-          </div>
-
-          <!-- Logos Row 2 -->
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img
-                src="img/602cf9647dfc5e3c6b2b5c963179ff73f938fe31.png"
-                class="client-logo"
-                alt="Pivotal"
-              />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img
-                src="img/ad17ddf4d6a6cd2bba5b8dc198c793434503d318.png"
-                class="client-logo"
-                alt="Infineon"
-              />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img src="img/Micronlogo.png" class="client-logo" alt="Micron" />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img
-                src="img/297e20df920bb226000767ca4b9fc14238e7727a.png"
-                class="client-logo"
-                alt="ST"
-              />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img src="img/FAB.png" class="client-logo" alt="FAB" />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img src="img/Chinese 1.png" class="client-logo" alt="Chinese" />
-            </figure>
-          </div>
-
-          <!-- Logos Row 3 -->
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img src="img/ichor.png" class="client-logo" alt="Ichor" />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img src="img/kyocera.png" class="client-logo" alt="Kyocera" />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img src="img/silterra.png" class="client-logo" alt="Silterra" />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img src="img/soitec.png" class="client-logo" alt="Soitec" />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img
-                src="img/ThermoQuartz.png"
-                class="client-logo"
-                alt="ThermoQuartz"
-              />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img src="img/uct.png" class="client-logo" alt="UCT" />
-            </figure>
-          </div>
-          <!-- Logos Row 4 -->
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img src="img/VISlogo.png" class="client-logo" alt="VIS" />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img src="img/Vitallogo.png" class="client-logo" alt="Vital" />
-            </figure>
-          </div>
-          <div class="col text-center">
-            <figure class="client-figure m-0  rounded-4">
-              <img
-                src="img/Deefinelogo.png"
-                class="client-logo"
-                alt="Deefine"
-              />
-            </figure>
-          </div>
-        </div>
-
-        <div class="text-center mt-5">
-          <p class="text-muted">
-            Join 150+ semiconductor companies that trust us with their talent
-            needs
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <footer>
-      <div class="container">
-        <div class="row gy-4">
-          <div class="col-lg-4 col-md-6">
-            <img
-              src="img/Footerlogo.png"
-              alt="Arix"
-              class="mb-3 brightness-0 invert"
-              style="height: 40px; filter: brightness(0) invert(1)"
-            />
-            <p class="small text-secondary">
-              Leading Semiconductor Engineering Solutions Provider, Connecting
-              Exceptional Professionals with Industry Pioneers.
-            </p>
-          </div>
-          <div class="col-lg-3 col-md-6">
-            <h5 class="text-white mb-3">Services</h5>
-            <ul class="list-unstyled text-secondary small">
-              <li class="mb-2">
-                <a href="services.html">Project Consulting</a>
-              </li>
-              <li class="mb-2">
-                <a href="services.html">Procurement & Sourcing</a>
-              </li>
-              <li class="mb-2">
-                <a href="services.html">Contract Staffing</a>
-              </li>
-              <li class="mb-2">
-                <a href="services.html">Full Turnkey Solutions</a>
-              </li>
-            </ul>
-          </div>
-          <div class="col-lg-3 col-md-6">
-            <h5 class="text-white mb-3">Expertise</h5>
-            <ul class="list-unstyled text-secondary small">
-              <li class="mb-2">
-                <a href="expertise.html">Equipment Engineering</a>
-              </li>
-              <li class="mb-2">
-                <a href="expertise.html">Spare & Consumable Parts</a>
-              </li>
-              <li class="mb-2">
-                <a href="expertise.html">Retrofit & Modification</a>
-              </li>
-              <li class="mb-2">
-                <a href="expertise.html">200mm & 300mm Fabs</a>
-              </li>
-            </ul>
-          </div>
-          <div class="col-lg-2 col-md-6">
-            <h5 class="text-white mb-3">Contact</h5>
-            <ul class="list-unstyled text-secondary small">
-              <li class="mb-2">
-                <i class="fas fa-envelope me-2"></i> sales@arixconsult.com
-              </li>
-              <li class="mb-2">
-                <i class="fas fa-phone me-2"></i> +65 6931 7027
-              </li>
-            </ul>
-            <img
-              src="img/SecurityCertificate.png"
-              alt="Secured"
-              class="mt-2"
-              style="max-width: 100px"
-            />
-          </div>
-        </div>
-        <div
-          class="border-top border-secondary mt-4 pt-4 text-center text-sm text-secondary"
-        >
-          <p class="mb-0 small">
-            © 2024 Arix Consultancy Pte Ltd. All rights reserved.
-          </p>
-        </div>
-      </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/main.js"></script>
-  </body>
 </html>
