@@ -1,0 +1,409 @@
+@import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css');
+
+/* Imported from original index.css for visual fidelity */
+:root {
+    --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+    /* Original Palette */
+    --color-blue-50: oklch(.97 .014 254.604);
+    --color-blue-100: oklch(.932 .032 255.585);
+    --color-blue-600: oklch(.546 .245 262.881);
+    --color-indigo-50: oklch(.962 .018 272.314);
+    --color-indigo-600: oklch(.511 .262 276.966);
+    --color-purple-50: oklch(.977 .014 308.299);
+    --color-purple-600: oklch(.558 .288 302.321);
+    --color-green-50: oklch(.982 .018 155.826);
+    --color-green-600: oklch(.627 .194 149.214);
+    --color-yellow-500: oklch(.795 .184 86.047);
+    --color-teal-600: oklch(.6 .118 184.704);
+    --color-orange-600: oklch(.646 .222 41.116);
+
+    /* Greys */
+    --color-gray-50: oklch(.985 .002 247.839);
+    --color-gray-100: oklch(.967 .003 264.542);
+    --color-gray-200: oklch(.928 .006 264.531);
+    --color-gray-300: oklch(.872 .01 258.338);
+    --color-gray-500: oklch(.551 .027 264.364);
+    --color-gray-600: oklch(.446 .03 256.802);
+    --color-gray-700: oklch(.373 .034 259.733);
+    --color-gray-800: oklch(.278 .033 256.848);
+    --color-gray-900: oklch(.21 .034 264.665);
+
+    --font-heading: var(--font-sans);
+    --font-body: var(--font-sans);
+
+    /* Bootstrap overrides */
+    --bs-body-font-family: var(--font-sans);
+    --bs-heading-font-family: var(--font-sans);
+    --bs-primary: #1d4ed8;
+    /* Fallback/Approx for blue-600 */
+    --bs-primary-rgb: 29, 78, 216;
+}
+
+/* Apply specific colors if browser supports oklch (most modern ones do) */
+@supports (color: oklch(0 0 0)) {
+    :root {
+        --bs-primary: var(--color-blue-600);
+        --bs-body-color: var(--color-gray-700);
+        --bs-heading-color: var(--color-gray-900);
+    }
+
+    .text-muted {
+        color: var(--color-gray-600) !important;
+    }
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-gray-700);
+    padding-top: 80px;
+    background-color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    /* Bold as per design analysis */
+    color: var(--color-gray-900);
+    letter-spacing: -0.025em;
+}
+
+p{
+    font-size:1.125rem;
+}
+
+/* Navbar */
+.navbar {
+    backdrop-filter: blur(8px);
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    border-bottom: 1px solid var(--color-gray-200);
+    align-items: center;
+}
+
+.navbar .nav-link{
+    margin-right: 0.8rem;
+    font-weight: 400;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--color-gray-600) !important;
+    transition: color 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    font-size: 0.95rem;
+}
+
+.navbar-brand img{
+    width: auto;
+    height: auto;
+    max-height: 56px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--color-blue-600) !important;
+}
+
+/* Buttons - Matching the Dark Navy Primary of the live site */
+.btn {
+    border-radius: 8px !important;
+    /* Enforce 8px radius from design tokens */
+}
+
+.btn-primary {
+    background-color: var(--color-gray-900);
+    /* Dark Navy */
+    border-color: var(--color-gray-900);
+    color: white;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-blue-600);
+    /* Blue accent on hover */
+    border-color: var(--color-blue-600);
+    color: white;
+}
+
+.btn-outline-primary {
+    color: var(--color-gray-900);
+    border-color: var(--color-gray-900);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--color-gray-900);
+    color: white;
+}
+
+/* Cards */
+.card {
+    border: 1px solid var(--color-gray-200);
+    border-radius: 0.75rem;
+    transition: transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s;
+    height: 100%;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.feature-icon-wrapper {
+    width: 3.5rem;
+    height: 3.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+/* Specific Colors for Icons */
+.bg-blue {
+    background-color: var(--color-blue-600);
+    color: white;
+}
+
+.bg-green {
+    background-color: var(--color-green-600);
+    color: white;
+}
+
+.bg-indigo {
+    background-color: var(--color-indigo-600);
+    color: white;
+}
+
+.bg-yellow {
+    background-color: var(--color-yellow-500);
+    color: white;
+}
+
+.bg-purple {
+    background-color: var(--color-purple-600);
+    color: white;
+}
+
+.bg-teal {
+    background-color: var(--color-teal-600);
+    color: white;
+}
+
+.bg-orange {
+    background-color: var(--color-orange-600);
+    color: white;
+}
+
+/* Carousel - make each slide fill viewport height (minus fixed navbar) */
+.carousel,
+.carousel-inner,
+.carousel-item {
+    height: calc(100vh - 150px);
+    min-height: 300px;
+}
+
+/* Ensure images fill the slide fully */
+.carousel-item img.carousel-img-fit {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Carousel caption: center vertically on md+ while keeping mobile caption at bottom */
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);  
+    padding: 2rem;
+    left: 0;
+    right: 0;
+    bottom: auto;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    position:absolute;
+    top:0;
+    height: 100%;
+
+}
+
+@media (min-width: 768px) {
+    .carousel-caption {
+        top: 50%;
+        transform: translateY(-50%);
+    }
+}
+
+/* Remove the mobile caption overlay (was inline rgba) so mobile captions are transparent too */
+@media (max-width: 767.98px) {
+    .carousel .d-md-none {
+        background: transparent !important;
+    }
+}
+
+.carousel-img-fit {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Sections */
+section {
+    padding: 5rem 0;
+}
+
+.section-grey {
+    background-color: #eef2ff;
+    padding:5rem 0;
+}
+
+/* Footer */
+footer {
+    background-color: var(--color-gray-900);
+    color: var(--color-gray-300);
+    padding: 4rem 0;
+}
+
+footer h5 {
+    color: white;
+    font-weight: 700;
+}
+
+footer a {
+    color: var(--color-gray-300);
+    text-decoration: none;
+    transition: color 0.15s;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* Utilities */
+.text-primary-custom {
+    color: var(--color-blue-600);
+}
+
+.bg-light {
+    background-color: var(--color-gray-50) !important;
+}
+
+/* Logo Grid */
+.client-logo {
+    max-width: 100%;
+    transition: all 0.3s;
+    opacity: 1;
+    display: block;
+}
+
+.client-logo:hover {
+    transform: scale(1.05);
+}
+
+/* Companies logos: make each column a square and have images cover */
+.companies-logos .col {
+    aspect-ratio: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.companies-logos .col .client-logo {
+    width: 100%;     
+}
+
+/* Figure wrapper for logos: make it fill the column and remove default margins */
+.client-figure {
+    width: 100%;
+    height: 90%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:15px;
+    border:1px solid rgba(0, 0, 0, 0.09);
+    transition: border 0.3s;    
+}
+
+.carousel-control-next, .carousel-control-prev{
+    width:50px;
+    height: 50px;
+    top:50%;
+    transform: translateY(-50%);
+    background:#fff;
+    border-radius: 50%;    
+    opacity: 1;
+    line-height: 46px;
+}
+
+.carousel-control-prev{left:20px;}
+.carousel-control-next{right:20px;}
+
+.carousel-control-next-icon, .carousel-control-prev-icon{
+    background:none;
+}
+
+.client-figure:hover{
+    border:1px solid var(--color-blue-500);
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Customers section background (Key Customers, Partners & Regions) */
+.customers-section {
+    background-color: #EEF4FF;
+}
+
+.customers-section .country-card{
+    background:#EEF4FF;
+}
+
+.section-padding{
+    padding:6rem 0;
+}
+
+.custom-container{
+    width:75%;
+    margin:0 auto;
+}
+
+.corevalues .card p{
+    font-size:1rem;
+}
+
+.keycol p{
+    font-size:1rem;
+}
+
+.badge{
+    font-weight: 400;
+}
+
+@media screen and (max-width: 768px) {
+    .custom-container{
+        width:90%;
+    }      
+    .client-figure {
+        padding:5px;
+    }
+    .companies-logos .col{
+        margin:0;
+    }
+    .section-padding{
+        padding:2rem 0;
+    }
+    section {
+    padding: 2rem 0;
+    }
+
+    .section-grey {
+        background-color: #eef2ff;
+        padding:2rem 0;
+    }
+}

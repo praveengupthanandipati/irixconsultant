@@ -1,0 +1,149 @@
+/* Market Positioning Section - Matching the Uploaded Visual Requirement */
+
+#market-positioning {
+    background-color: transparent;
+    padding: 4rem 0;
+    text-align: center;
+    /* Center everything by default as per image */
+}
+
+#market-positioning .intro {
+    max-width: 900px;
+    margin: 0 auto 3rem auto;
+}
+
+#market-positioning .title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--color-gray-900);
+}
+
+#market-positioning .lead {
+    font-size: 1rem;
+    color: var(--color-gray-600);
+    line-height: 1.6;
+}
+
+/* Layout Container */
+#market-positioning .content {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    /* Spacing between Regional and Edges sections */
+}
+
+/* Subheadings */
+#market-positioning .sub {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: var(--color-gray-900);
+    position: relative;
+    display: inline-block;
+}
+
+/* Regional Section */
+#market-positioning .regional {
+    width: 100%;
+}
+
+#market-positioning .regions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+/* Pill Styles for Regions - Matching Reference */
+#market-positioning .region {
+    background-color: white;
+    border: 2px solid var(--color-blue-600);
+    /* Blue Border */
+    color: var(--color-gray-700);
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    /* Pill shape */
+    font-size: 1rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+#market-positioning .region:hover {
+    background-color: var(--color-blue-50);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Competitive Edge Section */
+#market-positioning .edges {
+    width: 100%;
+}
+
+#market-positioning .grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+/* Card Styles - Matching Reference */
+#market-positioning .card {
+    background-color: white;
+    padding: 3rem 2rem;
+    border-radius: 12px;
+    border: none;
+    /* Reference image has very subtle or no border, mostly shadow */
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
+    /* Soft diffuse shadow */
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Center content in card */
+    text-align: center;
+    flex: 1;
+    min-width: 280px;
+    /* Limit width removed to allow w-100 to work */
+}
+
+#market-positioning .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.15);
+}
+
+/* Circular Icon Containers */
+#market-positioning .card .icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    /* Circle */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+#market-positioning .card .icon svg {
+    width: 32px;
+    height: 32px;
+    color: white;
+}
+
+#market-positioning .edge-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: var(--color-gray-900);
+}
+
+#market-positioning .edge-desc {
+    font-size: 0.95rem;
+    color: var(--color-gray-500);
+    line-height: 1.5;
+    margin: 0;
+}
